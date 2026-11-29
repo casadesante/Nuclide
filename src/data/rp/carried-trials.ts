@@ -2186,17 +2186,17 @@ export const carriedTrials: EntityInput[] = [
     "name": "Copper Cu 64 PSMA I&T PET Imaging in Men With Newly Diagnosed Prostate Cancer",
     "nct": "NCT06235151",
     "phase": "3",
-    "status": "active",
+    "status": "completed",
     "sponsor": "Curium US LLC",
-    "enrolled": 439,
-    "asOf": "2026-09-16",
+    "enrolled": 443,
+    "asOf": "2026-11-29",
     "tags": [
       "pipeline",
       "ctgov-ingest"
     ],
     "setting": "Phase 3, Multi-Center, Open-label Study to Test the Diagnostic Performance of Copper Cu 64 PSMA I&T PET/CT in Staging Men With Newly Diagnosed Unfavorable Intermediate-risk, High-risk or Very High-risk Prostate Cancer Electing to Undergo Radical Prostatectomy With Pelvic Lymph Node Dissection",
-    "tldr": "A phase 3 trial of Copper Cu 64 PSMA I&T in prostate cancer, run by Curium US LLC, active and no longer recruiting.",
-    "summary": "Copper Cu 64 PSMA I&T PET Imaging in Men With Newly Diagnosed Prostate Cancer is a phase 3 interventional study registered as NCT06235151 by Curium US LLC, with 439 participants enrolled, started 2024-04-01 and due to reach its primary completion in 2026-09. Interventions recorded: Copper Cu 64 PSMA I&T.",
+    "tldr": "A phase 3 trial of Copper Cu 64 PSMA I&T in prostate cancer, run by Curium US LLC, completed with 443 men enrolled.",
+    "summary": "Copper Cu 64 PSMA I&T PET Imaging in Men With Newly Diagnosed Prostate Cancer is a phase 3 interventional study registered as NCT06235151 by Curium US LLC, with 443 participants enrolled (actual), started 2024-04-01 and reached primary and study completion on 2026-10-30; the registry status moved to completed in November 2026 and no results are posted there. Interventions recorded: Copper Cu 64 PSMA I&T.",
     "indications": [
       "prostate",
       "prostate-high-risk"
