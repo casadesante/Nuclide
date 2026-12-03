@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-07",
- "trials": 7699,
- "trialsCTG": 7232,
- "trialsCTIS": 467,
+ "generated": "2026-12-03",
+ "trials": 7754,
+ "trialsCTG": 7274,
+ "trialsCTIS": 480,
  "products": 1556,
  "regions": 32,
  "agents": 201,
  "agentsNotInUS": 77,
- "papers": 135419,
+ "papers": 136623,
  "paperYears": [
   2015,
   2016,
@@ -22,7 +22,7 @@
   2025,
   2026
  ],
- "papersCore": 64075,
+ "papersCore": 64679,
  "abstracts": 38788,
  "abstractYears": [
   2015,
@@ -250,25 +250,25 @@
   2025,
   2026
  ],
- "gaps": 18699,
- "ideas": 1314,
+ "gaps": 18894,
+ "ideas": 1330,
  "ideaLenses": {
-  "momentum-no-trials": 69,
+  "momentum-no-trials": 75,
   "first-in-human": 76,
-  "unmet-need": 465,
+  "unmet-need": 471,
   "therapy-partner": 49,
   "indication-expansion": 24,
   "needs-vs-trials": 27,
-  "isotope-gap": 126,
+  "isotope-gap": 129,
   "patent-momentum": 19,
-  "companion-imaging": 12,
-  "congress-signal": 100,
+  "companion-imaging": 13,
+  "congress-signal": 98,
   "adc-validated": 8,
   "academic-only": 10,
   "approved-abroad": 58,
   "china-only": 7,
   "new-agent": 121,
-  "stalled": 143
+  "stalled": 145
  },
- "bytes": 87884666
+ "bytes": 88456540
 }
