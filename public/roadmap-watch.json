@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-26",
+ "generatedAt": "2026-12-10",
  "offline": false,
  "requests": 8,
  "roadmaps": [
@@ -185,7 +185,7 @@
     "checked": 2,
     "contradictions": 0,
     "explained": 0,
-    "papers": 0,
+    "papers": 1,
     "watch": 1,
     "watchPassed": 0
    },
@@ -244,7 +244,15 @@
      },
      "contradictions": [],
      "explained": [],
-     "papers": []
+     "papers": [
+      {
+       "pmid": "42896583",
+       "doi": "10.1182/bloodadvances.2025019500",
+       "title": "MRD-guided ibrutinib plus venetoclax improves quality of life in relapsed/refractory CLL: the HOVON 141/VISION trial results.",
+       "journal": "Blood Adv",
+       "date": "2026-12-01"
+      }
+     ]
     }
    ],
    "watch": [
@@ -359,7 +367,7 @@
     "checked": 3,
     "contradictions": 0,
     "explained": 0,
-    "papers": 1,
+    "papers": 2,
     "watch": 3,
     "watchPassed": 0
    },
@@ -453,7 +461,15 @@
      },
      "contradictions": [],
      "explained": [],
-     "papers": []
+     "papers": [
+      {
+       "pmid": "42896583",
+       "doi": "10.1182/bloodadvances.2025019500",
+       "title": "MRD-guided ibrutinib plus venetoclax improves quality of life in relapsed/refractory CLL: the HOVON 141/VISION trial results.",
+       "journal": "Blood Adv",
+       "date": "2026-12-01"
+      }
+     ]
     }
    ],
    "watch": [
@@ -502,7 +518,7 @@
     "checked": 2,
     "contradictions": 0,
     "explained": 0,
-    "papers": 1,
+    "papers": 2,
     "watch": 0,
     "watchPassed": 0
    },
@@ -569,7 +585,15 @@
      },
      "contradictions": [],
      "explained": [],
-     "papers": []
+     "papers": [
+      {
+       "pmid": "42896583",
+       "doi": "10.1182/bloodadvances.2025019500",
+       "title": "MRD-guided ibrutinib plus venetoclax improves quality of life in relapsed/refractory CLL: the HOVON 141/VISION trial results.",
+       "journal": "Blood Adv",
+       "date": "2026-12-01"
+      }
+     ]
     }
    ],
    "watch": [],
