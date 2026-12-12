@@ -1,25 +1,45 @@
-# Change proposals 2026-11-29
+# Change proposals 2026-12-12
 
-Drafted by scripts/propose-updates.ts from: factcheck 2026-11-16, trialChanges 2026-11-16, fda 2026-11-18, regional 2026-11-18.
+Drafted by scripts/propose-updates.ts from: factcheck 2026-11-23, trialChanges 2026-11-23, fda 2026-11-25, regional 2026-11-25.
 
 Review each line against its source. Apply by editing the file named; nothing is applied automatically.
 
-## High confidence (17)
+## High confidence (20)
 
+- [ ] **Cabozantinib** ([page](https://nuclide-virid.vercel.app/drugs/cabozantinib/)) · regulatory-event · `regulatoryEvents`
+  - current: 1 events; none dated 2026-11-19
+  - proposed: { date: "2026-11-19", type: "approval", region: "US", note: "OMCAZIO (CABOZANTINIB LAURYLSULFATE): Labeling", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220613" }
+  - evidence: HANDA ONCOL · SUPPL 1 · Labeling ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220613))
+  - file: `src/data/drugs.ts:1`
+- [ ] **Cabozantinib** ([page](https://nuclide-virid.vercel.app/drugs/cabozantinib/)) · regulatory-event · `regulatoryEvents`
+  - current: 1 events; none dated 2026-11-19
+  - proposed: { date: "2026-11-19", type: "approval", region: "US", note: "CABOMETYX (CABOZANTINIB): Labeling", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208692" }
+  - evidence: EXELIXIS INC · SUPPL 21 · Labeling ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208692))
+  - file: `src/data/drugs.ts:1`
+- [ ] **Cabozantinib** ([page](https://nuclide-virid.vercel.app/drugs/cabozantinib/)) · regulatory-event · `regulatoryEvents`
+  - current: 1 events; none dated 2026-11-19
+  - proposed: { date: "2026-11-19", type: "approval", region: "US", note: "COMETRIQ (CABOZANTINIB): Labeling", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203756" }
+  - evidence: EXELIXIS · SUPPL 15 · Labeling ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203756))
+  - file: `src/data/drugs.ts:1`
+- [ ] **Temozolomide** ([page](https://nuclide-virid.vercel.app/drugs/temozolomide/)) · regulatory-event · `regulatoryEvents`
+  - current: 0 events; none dated 2026-11-18
+  - proposed: { date: "2026-11-18", type: "approval", region: "US", note: "TEMOZOLOMIDE (TEMOZOLOMIDE): Labeling", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=078879" }
+  - evidence: HERITAGE · SUPPL 20 · Labeling ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=078879))
+  - file: `src/data/drugs.ts:1`
 - [ ] **Durvalumab** ([page](https://nuclide-virid.vercel.app/drugs/durvalumab/)) · regulatory-event · `regulatoryEvents`
   - current: 9 events; none dated 2026-11-13
   - proposed: { date: "2026-11-13", type: "approval", region: "US", note: "IMFINZI (DURVALUMAB): Efficacy", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761069" }
   - evidence: ASTRAZENECA UK LTD · SUPPL 59 · Efficacy ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761069))
   - file: `src/data/drugs.ts:1`
-- [ ] **Cabozantinib** ([page](https://nuclide-virid.vercel.app/drugs/cabozantinib/)) · regulatory-event · `regulatoryEvents`
-  - current: 1 events; none dated 2026-10-16
-  - proposed: { date: "2026-10-16", type: "approval", region: "US", note: "CABOZANTINIB S-MALATE (CABOZANTINIB S-MALATE): ORIG", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217870" }
-  - evidence: CIPLA · ORIG 1 · ORIG ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217870))
-  - file: `src/data/drugs.ts:1`
 - [ ] **Pembrolizumab** ([page](https://nuclide-virid.vercel.app/drugs/pembrolizumab/)) · regulatory-event · `regulatoryEvents`
   - current: 12 events; none dated 2026-10-16
   - proposed: { date: "2026-10-16", type: "approval", region: "US", note: "KEYTRUDA (PEMBROLIZUMAB): Efficacy", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125514" }
   - evidence: MERCK SHARP DOHME · SUPPL 191 · Efficacy ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125514))
+  - file: `src/data/drugs.ts:1`
+- [ ] **Cabozantinib** ([page](https://nuclide-virid.vercel.app/drugs/cabozantinib/)) · regulatory-event · `regulatoryEvents`
+  - current: 1 events; none dated 2026-10-16
+  - proposed: { date: "2026-10-16", type: "approval", region: "US", note: "CABOZANTINIB S-MALATE (CABOZANTINIB S-MALATE): ORIG", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217870" }
+  - evidence: CIPLA · ORIG 1 · ORIG ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217870))
   - file: `src/data/drugs.ts:1`
 - [ ] **Pembrolizumab** ([page](https://nuclide-virid.vercel.app/drugs/pembrolizumab/)) · regulatory-event · `regulatoryEvents`
   - current: 12 events; none dated 2026-10-16
@@ -86,13 +106,8 @@ Review each line against its source. Apply by editing the file named; nothing is
   - proposed: { date: "2026-07-31", type: "approval", region: "US", note: "KEYTRUDA QLEX (PEMBROLIZUMAB AND BERAHYALURONIDASE ALFA-PMPH): Labeling", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761467" }
   - evidence: MERCK SHARP DOHME · SUPPL 15 · Labeling ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761467))
   - file: `src/data/drugs.ts:1`
-- [ ] **Florbetaben F-18** ([page](https://nuclide-virid.vercel.app/drugs/f-18-florbetaben/)) · regulatory-event · `regulatoryEvents`
-  - current: 0 events; none dated 2026-07-22
-  - proposed: { date: "2026-07-22", type: "approval", region: "US", note: "NEURACEQ (FLORBETABEN F 18): Labeling", source: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204677" }
-  - evidence: LANTHEUS · SUPPL 41 · Labeling ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204677))
-  - file: `src/data/rp/agents-neuro.ts:104`
 
-## Medium confidence (11)
+## Medium confidence (10)
 
 - [ ] **CYC-009: Technegas versus xenon-133 ventilation imaging** ([page](https://nuclide-virid.vercel.app/trials/nct03054870/)) · trial-status · `status`
   - current: historic
@@ -143,10 +158,6 @@ Review each line against its source. Apply by editing the file named; nothing is
   - current: (not in corpus)
   - proposed: add product LUTETIUM LU-177 DOTATATE with a US approval dated 2026-09-21
   - evidence: BRAVNETSA (LUTETIUM LU-177 DOTATATE) ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217060))
-- [ ] **CITRIC ACID ANHYDROUS AND 13C UREA** · new-product · `new drug record`
-  - current: (not in corpus)
-  - proposed: add product CITRIC ACID ANHYDROUS AND 13C UREA with a US approval dated 2026-07-24
-  - evidence: IDKIT:HP (CITRIC ACID ANHYDROUS AND 13C UREA) ([source](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021314))
 
 ## Low confidence (1)
 
